@@ -1,0 +1,32 @@
+<div class="p-6 max-w-md mx-auto bg-white rounded-xl shadow-md">
+    <h2 class="text-2xl font-bold text-gray-900 mb-4">Orange ID with Environment Variables</h2>
+    
+    <!-- Example with custom environment variable names -->
+    <orange-id-auth
+        authType="sign-in"
+        baseUrlEnvVar="CUSTOM_ORANGE_ID_BASE_URL"
+        authCallbackUrlEnvVar="CUSTOM_ORANGE_ID_CALLBACK_URL"
+        tenantIdEnvVar="CUSTOM_ORANGE_ID_TENANT_ID"
+        subscriptionKeyEnvVar="CUSTOM_ORANGE_ID_SUBSCRIPTION_KEY"
+        walletConnectIdEnvVar="CUSTOM_ORANGE_ID_WALLET_CONNECT_ID"
+        [showTitle]="true"
+        title="Sign in with custom environment variables"
+        [customOptions]="{ enableGoogleLogin: true, enableAppleLogin: true }"
+        (authStarted)="onAuthStarted()"
+        (authSuccess)="onAuthSuccess()"
+        (authError)="onAuthError($event)">
+    </orange-id-auth>
+    
+    <!-- Example with default environment variable names -->
+    <div class="mt-6">
+        <orange-id-auth
+            authType="sign-up"
+            [showTitle]="true"
+            title="Sign up with default environment variables"
+            [customOptions]="{ enableGoogleLogin: true, enableEmailLogin: true }"
+            (authStarted)="onAuthStarted()"
+            (authSuccess)="onAuthSuccess()"
+            (authError)="onAuthError($event)">
+        </orange-id-auth>
+    </div>
+</div>

@@ -1,0 +1,51 @@
+<div class="example-container">
+    <h2>Orange ID Authentication Examples</h2>
+    
+    <!-- Basic Usage -->
+    <div class="example-section">
+        <h3>Basic Usage</h3>
+        <orange-id-auth></orange-id-auth>
+    </div>
+    
+    <!-- Sign-In Example -->
+    <div class="example-section">
+        <h3>Sign-In Example</h3>
+        <orange-id-auth
+            authType="sign-in"
+            [disabled]="isConnecting"
+            (authStarted)="onAuthStarted()"
+            (authSuccess)="onAuthSuccess()"
+            (authError)="onAuthError($event)">
+        </orange-id-auth>
+    </div>
+    
+    <!-- Sign-Up Example -->
+    <div class="example-section">
+        <h3>Sign-Up Example</h3>
+        <orange-id-auth
+            authType="sign-up"
+            [disabled]="isConnecting"
+            (authStarted)="onAuthStarted()"
+            (authSuccess)="onAuthSuccess()"
+            (authError)="onAuthError($event)">
+        </orange-id-auth>
+    </div>
+    
+    <!-- Custom Configuration Example -->
+    <div class="example-section">
+        <h3>Custom Configuration</h3>
+        <orange-id-auth
+            authType="sign-in"
+            [showTitle]="false"
+            [customOptions]="customAuthOptions"
+            (authError)="onAuthError($event)">
+        </orange-id-auth>
+    </div>
+    
+    <!-- Status Display -->
+    @if (statusMessage) {
+    <div class="status-message" [class.error]="isError">
+        {{ statusMessage }}
+    </div>
+    }
+</div>

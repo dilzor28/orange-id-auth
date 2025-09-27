@@ -1,0 +1,88 @@
+// Sample Sign-In Component Styles
+// This demonstrates how to style a page using the Orange ID auth component
+
+.sample-sign-in {
+    .mat-mdc-fab {
+        transition: all 0.3s ease;
+        
+        &:hover:not(:disabled) {
+            transform: scale(1.05);
+        }
+        
+        &:disabled {
+            opacity: 0.6;
+        }
+    }
+    
+    .mat-mdc-progress-spinner {
+        color: white;
+    }
+    
+    // Custom styling for the example information box
+    .example-info {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 20px;
+        
+        h3 {
+            margin-top: 0;
+            font-weight: 600;
+        }
+        
+        ul {
+            margin: 10px 0 0 0;
+            padding-left: 20px;
+            
+            li {
+                margin-bottom: 5px;
+                opacity: 0.9;
+            }
+        }
+    }
+    
+    // Enhanced card styling
+    .mat-mdc-card {
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: box-shadow 0.3s ease;
+        
+        &:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+    }
+    
+    // Custom alert styling
+    .fuse-alert {
+        border-radius: 8px;
+        
+        &[type="info"] {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border-color: #2196f3;
+        }
+        
+        &[type="success"] {
+            background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+            border-color: #4caf50;
+        }
+        
+        &[type="error"] {
+            background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+            border-color: #f44336;
+        }
+    }
+    
+    // Responsive adjustments
+    @media (max-width: 768px) {
+        .mat-mdc-card {
+            margin: 10px;
+            border-radius: 12px;
+        }
+        
+        .example-info {
+            padding: 15px;
+            margin: 15px 10px 0 10px;
+        }
+    }
+}

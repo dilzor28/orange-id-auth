@@ -1,0 +1,25 @@
+.orange-id-auth {
+    .mat-mdc-fab {
+        transition: all 0.3s ease;
+        
+        &:hover:not(:disabled) {
+            transform: scale(1.05);
+        }
+        
+        &:disabled {
+            opacity: 0.6;
+        }
+    }
+    
+    .mat-mdc-progress-spinner {
+        color: white;
+    }
+    
+    svg {
+        transition: all 0.2s ease;
+    }
+    
+    mat-icon {
+        transition: all 0.2s ease;
+    }
+}
